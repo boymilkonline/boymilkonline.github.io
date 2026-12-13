@@ -1,5 +1,12 @@
-// Three alternate vinyl sleeves, each with its own matching front and back.
+// Primary vinyl sleeve followed by three alternate editions.
 const images = [
+  {
+    src: 'assets/porcelain.webp',
+    back: 'assets/porcelain-back.webp',
+    alt: 'A porcelain clockwork rabbit climbs out of a red and cobalt milk carton beneath an iridescent moth.',
+    backAlt: 'The matching reverse sleeve, with the porcelain rabbit seen from behind and the unreleased track titles obscured.',
+    label: 'MILK!'
+  },
   {
     src: 'assets/bunny.webp',
     back: 'assets/bunny-back.webp',
@@ -66,7 +73,7 @@ function show(index) {
   art.alt = images[index].alt;
   backArt.src = images[index].back;
   backArt.alt = images[index].backAlt;
-  document.body.classList.toggle('flipped', index === 2);
+  document.body.classList.toggle('flipped', index === 3);
   setFace(false);
 }
 turn.addEventListener('click', () => {
