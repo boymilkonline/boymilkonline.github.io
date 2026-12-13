@@ -1,5 +1,6 @@
 # boymilk — MILK!
-A static, experimental coming-soon page. No dependencies, tracking, accounts or backend.
+A static, experimental coming-soon page.
+Official website for boymilk.
 
 ## Preview
 Open index.html in a browser, or run `python3 -m http.server 8000` in this folder and open http://localhost:8000.
