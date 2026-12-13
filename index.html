@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#edebdf">
+<meta name="description" content="boymilk. MILK! — coming soon.">
+<title>boymilk — MILK!</title>
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<div class="paper">
+  <header class="masthead">
+    <a href="./" class="wordmark" aria-label="boymilk home">boymilk<span>✳</span></a>
+    <span class="issue">an ongoing experiment<br>in sound &amp; form</span>
+    <button class="switch" id="switch" aria-pressed="false" aria-label="Turn vinyl sleeve over" aria-controls="sleeve">TURN OVER <span>↗</span></button>
+  </header>
+  <main>
+    <section class="stage" aria-label="MILK! coming soon">
+      <div class="type">
+        <div class="edition"><span class="dot"></span> BOYMILK / 001</div>
+        <h1>MILK<span>!</span></h1>
+        <p class="sub">COMING<br>SOON<span>_</span></p>
+        <button class="shake" id="shake"><span class="arrow">↻</span> SHAKE WELL</button>
+        <span class="note">contents may change.</span>
+      </div>
+      <div class="art">
+        <div class="sleeve" id="sleeve">
+          <div class="sleeve-face sleeve-front" id="front-face" aria-hidden="false">
+            <img id="artwork" src="assets/bunny.webp" alt="A chrome mechanical rabbit leaps above an explosion of white liquid in darkness.">
+          </div>
+          <div class="sleeve-face sleeve-back" id="back-face" aria-hidden="true">
+            <img id="back-artwork" src="assets/bunny-back.webp" alt="The matching reverse sleeve for the chrome mechanical rabbit cover.">
+          </div>
+        </div>
+        <span class="art-label" aria-hidden="true">FIG. 01<br>THE ENGINE / FRONT</span>
+        <span class="corner" aria-hidden="true">+</span>
+      </div>
+      <div class="sticker" aria-hidden="true">NOT<br>FOR<br>RESALE<span>✳</span></div>
+      <span class="vertical">EXPERIMENTAL AUDIO PRODUCT</span>
+    </section>
+    <footer class="bottom">
+      <div class="barcode" aria-hidden="true"><span></span><small>0 &nbsp; 00001 &nbsp; 01101 &nbsp; 7</small></div>
+      <div class="footcopy">KEEP REFRIGERATED.<br><span>DO NOT CONSUME.</span></div>
+      <span class="status" id="status" role="status">undated / unreleased</span>
+      <button id="motion" class="motion" aria-pressed="false">MOTION ON</button>
+    </footer>
+  </main>
+</div>
+<div class="grain" aria-hidden="true"></div>
+</body>
+</html>
